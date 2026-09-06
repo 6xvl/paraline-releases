@@ -1,4 +1,20 @@
-# ParaLine Launcher
+<p align="center">
+  <img src="assets/paraline-logo.png" alt="ParaLine" width="380">
+</p>
+
+<p align="center">
+  <a href="https://github.com/6xvl/paraline-releases/releases/latest"><img src="https://img.shields.io/github/v/release/6xvl/paraline-releases?style=for-the-badge&label=Download&color=2ea44f&labelColor=1a1a2e&logo=github&logoColor=white" alt="Download the latest release"></a>
+  &nbsp;
+  <a href="https://discord.gg/XMXRPTDJv5"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1a2e" alt="Join the Discord"></a>
+  &nbsp;
+  <a href="https://www.patreon.com/6xvl"><img src="https://img.shields.io/badge/Support-Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white&labelColor=1a1a2e" alt="Support on Patreon"></a>
+</p>
+
+<p align="center">
+  <a href="https://store.steampowered.com/app/1118520/Paralives/"><img src="https://img.shields.io/badge/Game-Paralives-1b2838?style=for-the-badge&logo=steam&logoColor=white&labelColor=1a1a2e" alt="For Paralives on Steam"></a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Windows%20·%20macOS%20·%20Linux-supported-4c8eda?style=for-the-badge&labelColor=1a1a2e" alt="Windows, macOS, and Linux supported">
+</p>
 
 The mod manager and launcher for [Paralives](https://store.steampowered.com/app/1118520/Paralives/). Install mods in one click, browse the Steam Workshop, keep your saves backed up, and launch the game modded or vanilla.
 
